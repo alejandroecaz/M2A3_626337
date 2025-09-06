@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi Blog Personal</title>
+  <style>
+    :root { --gap: 12px; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 900px;
+           margin: 2rem auto; line-height: 1.5; padding: 0 1rem; }
+    header, nav, main, aside, footer, article, section { padding: 12px; border: 1px solid #ddd; margin-bottom: var(--gap); border-radius: 8px; }
+    nav a { margin-right: 8px; }
+    .label { font-weight: 600; }
+    time { color: #666; }
+    blockquote { margin: 0.5rem 0 0.5rem 1rem; padding-left: 1rem; border-left: 3px solid #ddd; font-style: italic; }
+    footer { display: grid; gap: 4px; }
+    @media (min-width: 860px) {
+      .layout { display: grid; grid-template-columns: 2fr 1fr; gap: var(--gap); }
+      main, aside { margin: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mi Blog Personal</h1>
+    <nav aria-label="Navegación principal">
+      <a href="#" title="Ir al inicio">Inicio</a>
+      <a href="#" title="Ver artículos">Artículos</a>
+      <a href="#contacto" title="Ir a la sección de contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <main id="contenido-principal">
+      <article>
+        <header>
+          <h2>Novedades de HTML5</h2>
+          <p>Publicado el <time datetime="2024-12-20">20/12/2024</time></p>
+        </header>
+
+        <p>HTML5 trae nuevas etiquetas <em>muy interesantes</em> para mejorar la web.</p>
+
+        <blockquote cite="https://www.goodreads.com/quotes/4675-books-are-a-uniquely-portable-magic">
+          “a uniquely portable magic” — <cite>Stephen King</cite>
+        </blockquote>
+
+        <p><span class="label">URL:</span> <a href="https://www.example.com" rel="noopener noreferrer">Visita example.com</a></p>
+
+        <p>Visita a la <abbr title="World Health Organization">WHO</abbr> para más información.</p>
+      </article>
+    </main>
+
+    <aside aria-labelledby="acerca">
+      <section>
+        <h2 id="acerca">Acerca de</h2>
+        <p>Desarrollador web y escritor ocasional.</p>
+      </section>
+
+      <section id="contacto" aria-labelledby="contacto-titulo">
+        <h2 id="contacto-titulo">Contacto</h2>
+        <address>
+          <span class="label">Email:</span>
+          <a href="mailto:contacto@ejemplo.com">contacto@ejemplo.com</a>
+        </address>
+      </section>
+    </aside>
+  </div>
+
+  <footer>
+    <small>© 2025 Mi Sitio</small>
+    <p>Hecho con <em>café</em> y paciencia.</p>
+  </footer>
+</body>
+</html>
